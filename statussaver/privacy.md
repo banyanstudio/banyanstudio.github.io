@@ -3,7 +3,7 @@
 **App:** Status Saver
 **Publisher:** Banyan Studio
 **Contact:** banyanstudio.dev@gmail.com
-**Last updated:** 2026-07-29
+**Last updated:** 2027-01-01
 
 This Privacy Policy describes how the Status Saver Android application ("the App", "we", "us") handles information when you use it. Please read it together with our [Terms & Conditions](terms.md).
 
@@ -65,9 +65,9 @@ To understand which features are used and to find and fix crashes, the App uses 
 - **Google Analytics for Firebase** — anonymous usage statistics
 - **Firebase Crashlytics** — crash reports
 
-**What the App itself records.** Five app interaction events, and nothing else: completing first-time setup (and whether it succeeded), saving a status (including whether it was a photo or a video, and whether the save succeeded), sharing a status, reposting a status, and switching this setting off.
+**What the App itself records.** Six app interaction events, and nothing else: completing first-time setup (and whether it succeeded), saving a status (including whether it was a photo or a video, and whether the save succeeded), sharing a status, reposting a status, asking Google Play to show its review prompt (never whether you left a review), and switching this setting off.
 
-**What the Firebase SDK records on its own.** Beyond those five, Google's SDK automatically records a standard set of events that we do not choose individually and cannot disable one by one — for example first opening the App, the start and length of a session, app updates, operating-system updates, and uninstalls. It also records standard device and app attributes: device model, operating system version, approximate country, app version, and device language. Crashlytics adds crash stack traces and the device state at the moment of a crash.
+**What the Firebase SDK records on its own.** Beyond those six, Google's SDK automatically records a standard set of events that we do not choose individually and cannot disable one by one — for example first opening the App, the start and length of a session, app updates, operating-system updates, and uninstalls. It also records standard device and app attributes: device model, operating system version, approximate country, app version, and device language. Crashlytics adds crash stack traces and the device state at the moment of a crash.
 
 **Identifiers.** A randomly generated app-instance identifier distinguishes one installation from another. It is not tied to your name, email, phone number, or any account — the App has none of those — and we make no attempt to identify you from it. Clearing the App's data or uninstalling it resets the identifier.
 
@@ -89,7 +89,7 @@ To understand which features are used and to find and fix crashes, the App uses 
 
 The App may ask whether you would like to rate it, using **Google Play's in-app review** service (provided by Google LLC). The prompt is drawn by Google Play, not by the App. Any rating or review you submit goes to Google Play under Google's own terms — the App never sees it, and receives no personal data back. Reviewing or dismissing makes no difference to how the App works.
 
-To decide whether to show the prompt at all, the App keeps three values in its own private storage on your device: when you first launched it, when it last showed the prompt, and a count of successful saves, shares, and reposts. The prompt appears only after at least five such actions *and* at least 180 days have passed since your first launch (or since the prompt was last shown). These three values never leave your device and are not sent to Google or to us.
+To decide whether to show the prompt at all, the App keeps three values in its own private storage on your device: when you first launched it, when it last showed the prompt, and a count of successful saves, shares, and reposts. The prompt appears only after at least five such actions *and* at least one day has passed since your first launch (or at least 90 days since the prompt was last requested). These three values never leave your device and are not sent to Google or to us.
 
 The Google Play Store itself may collect aggregate install or crash information independently of the App. That collection is governed by Google's own Privacy Policy and is outside our control.
 
