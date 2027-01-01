@@ -3,7 +3,7 @@
 **App:** Nodi (attendance tracker)  
 **Publisher:** Banyan Studio  
 **Contact:** banyanstudio.dev@gmail.com  
-**Last updated:** 2026-10-03
+**Last updated:** 2027-01-01
 
 These Terms & Conditions ("Terms") govern your use of the Nodi Android application ("the App"). By installing or using the App, you agree to these Terms. If you do not agree, do not install or use the App.
 
@@ -61,7 +61,7 @@ The App may be updated from time to time through the Google Play Store. Updates 
 
 ## 9. Third-party services
 
-The App is distributed through the Google Play Store, which is operated by Google and governed by Google's own terms and privacy policy. Your relationship with Google is independent of your relationship with us. The App integrates no third-party services, SDKs, advertising or analytics. If you use Android's device backup, or save a backup file to a cloud storage provider, those services are governed by their own terms.
+The App is distributed through the Google Play Store, which is operated by Google and governed by Google's own terms and privacy policy. Your relationship with Google is independent of your relationship with us. The App may use Google Play's in-app review service to ask for a rating; the card is drawn by Google Play, and any review you submit goes to Google Play, not to us. The App integrates no advertising or analytics. If you use Android's device backup, or save a backup file to a cloud storage provider, those services are governed by their own terms.
 
 ## 10. Disclaimers
 

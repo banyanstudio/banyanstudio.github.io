@@ -3,7 +3,7 @@
 **App:** Nodi (attendance tracker)  
 **Publisher:** Banyan Studio  
 **Contact:** banyanstudio.dev@gmail.com  
-**Last updated:** 2026-10-03
+**Last updated:** 2027-01-01
 
 This Privacy Policy describes how the Nodi Android application ("the App", "we", "us") handles information when you use it. Please read it together with our [Terms & Conditions](terms.md).
 
@@ -36,6 +36,7 @@ To work as an attendance tracker, the App keeps the following in its own private
 
 - **Attendance records.** For each day you record: the date, the day's status (Present, Half day, Absent or Holiday), and your check-in and check-out times, if any. These are kept in a local database.
 - **Your settings.** Week start day, workday length, 12- or 24-hour time, whether seconds are shown, reminder on/off and lead time, theme, how times are entered, and whether you have finished first-run setup.
+- **Review prompt values.** When you first used the App's review feature, when the review card was last requested, and how many full days you have completed since then. They only decide when the App may ask for a rating (see [section 5](#review-prompt)).
 
 Check-in and check-out times come from your device's own clock. Nothing is looked up online.
 
@@ -69,7 +70,15 @@ The App does **not** request internet, location, contacts, camera, microphone, p
 
 ## 5. Third parties
 
-The App shares no data with any third party, because it sends no data at all. Google Play, through which you install the App, may collect information about your installation (such as aggregate install numbers and crash information) under Google's own Privacy Policy; that collection happens outside the App and outside our control. The same applies to Android's device backup and to any cloud storage provider you pick when saving a backup file (section 3).
+The App shares no attendance data with any third party, and sends nothing over the internet itself. Google Play, through which you install the App, may collect information about your installation (such as aggregate install numbers and crash information) under Google's own Privacy Policy; that collection happens outside the App and outside our control. The same applies to Android's device backup and to any cloud storage provider you pick when saving a backup file (section 3).
+
+<a id="review-prompt"></a>
+
+### In-app review prompt
+
+The App may ask whether you would like to rate it, using **Google Play's in-app review** service (provided by Google LLC). To do this, the App asks the Google Play Store app on your device to show its review card; the card is drawn by Google Play, not by the App. Any rating or review you submit goes to Google Play under Google's own terms and privacy policy. The App is not told whether you left one, and none of your attendance records are shared. Reviewing or dismissing makes no difference to how the App works. Settings → **Rate Nodi** simply opens the App's Google Play page.
+
+The card can be requested only after you check out inside the App at the end of a full day, once at least five full days have been completed *and* at least 7 days have passed since you first used this feature (or at least 90 days since the card was last requested). Google Play may still choose not to show it. The three values behind this (section 2) are not sent to us or to Google Play. Like the App's other data, they may be included in Android's device backup if you have it turned on.
 
 ## 6. Children's privacy
 
